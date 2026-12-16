@@ -4,11 +4,11 @@
   "icons": [
     {
       "name": "假日飞行家（色彩加重）",
-      "url": "https://raw.githubusercontent.com/HenanLee/henanBox/main/holiday-colored.png"
+      "url": "https://raw.githubusercontent.com/HenanLee/henanBox/main/emby/icons/holivator-colored.png"
     },
     {
       "name": "假日飞行家（原版风格）",
-      "url": "https://raw.githubusercontent.com/HenanLee/henanBox/main/holivator-orginal.png"
+      "url": "https://raw.githubusercontent.com/HenanLee/henanBox/main/emby/icons/holivator-orginal.png"
     }
   ]
 }
