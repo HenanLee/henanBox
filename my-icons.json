@@ -1,1 +1,14 @@
-
+{
+  "name": "假日飞行家图标库",
+  "description": "假日飞行家自定义高清图标",
+  "icons": [
+    {
+      "name": "假日飞行家（色彩加重）",
+      "url": "https://raw.githubusercontent.com/你的用户名/my-icons/main/holivator-color.png"
+    },
+    {
+      "name": "假日小旅馆（原版风格）",
+      "url": "https://raw.githubusercontent.com/你的用户名/my-icons/main/holivator-original.png"
+    }
+  ]
+}
